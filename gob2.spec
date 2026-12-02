@@ -3,10 +3,10 @@
 Summary:	GTK+ Object Builder
 Name:		gob2
 Version:	2.0.20
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Development/GNOME and GTK+
-Url:		https://www.5z.com/jirka/linux.html#gob
+Url:		https://www.jirka.org/gob.html
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires:	autoconf
 BuildRequires:	automake
